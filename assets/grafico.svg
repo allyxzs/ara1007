@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="Forest area by biome">
+<rect width="920" height="520" rx="24" fill="#04120d"/>
+<text x="48" y="58" font-family="system-ui,sans-serif" font-size="30" font-weight="700" fill="#ecfdf5">Forest Atlas — area by biome</text>
+<text x="48" y="88" font-family="system-ui,sans-serif" font-size="16" fill="#6ee7b7">ARA 1007 · fictional demonstration catalogue · hectares</text>
+<text x="48" y="148" font-family="system-ui,sans-serif" font-size="17" fill="#d1fae5">Rainforest</text>
+<rect x="248" y="128" width="520" height="26" rx="13" fill="#0a2a1e"/>
+<rect x="248" y="128" width="437" height="26" rx="13" fill="#10b981"/>
+<text x="782" y="148" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#ecfdf5">31150 ha</text>
+<text x="48" y="208" font-family="system-ui,sans-serif" font-size="17" fill="#d1fae5">Cloud forest</text>
+<rect x="248" y="188" width="520" height="26" rx="13" fill="#0a2a1e"/>
+<rect x="248" y="188" width="146" height="26" rx="13" fill="#2dd4bf"/>
+<text x="782" y="208" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#ecfdf5">10400 ha</text>
+<text x="48" y="268" font-family="system-ui,sans-serif" font-size="17" fill="#d1fae5">Mangrove</text>
+<rect x="248" y="248" width="520" height="26" rx="13" fill="#0a2a1e"/>
+<rect x="248" y="248" width="113" height="26" rx="13" fill="#22d3ee"/>
+<text x="782" y="268" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#ecfdf5">8080 ha</text>
+<text x="48" y="328" font-family="system-ui,sans-serif" font-size="17" fill="#d1fae5">Savanna woodland</text>
+<rect x="248" y="308" width="520" height="26" rx="13" fill="#0a2a1e"/>
+<rect x="248" y="308" width="238" height="26" rx="13" fill="#a3e635"/>
+<text x="782" y="328" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#ecfdf5">16950 ha</text>
+<text x="48" y="388" font-family="system-ui,sans-serif" font-size="17" fill="#d1fae5">Temperate forest</text>
+<rect x="248" y="368" width="520" height="26" rx="13" fill="#0a2a1e"/>
+<rect x="248" y="368" width="180" height="26" rx="13" fill="#34d399"/>
+<text x="782" y="388" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#ecfdf5">12830 ha</text>
+<text x="48" y="448" font-family="system-ui,sans-serif" font-size="17" fill="#d1fae5">Boreal taiga</text>
+<rect x="248" y="428" width="520" height="26" rx="13" fill="#0a2a1e"/>
+<rect x="248" y="428" width="520" height="26" rx="13" fill="#67e8f9"/>
+<text x="782" y="448" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#ecfdf5">37060 ha</text>
+<text x="48" y="496" font-family="system-ui,sans-serif" font-size="14" fill="#5f8a76">Schematic demonstration data — not official cartography.</text>
+</svg>

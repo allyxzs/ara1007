@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1007 Forest Atlas logo">
+  <rect width="256" height="256" rx="56" fill="#04120d"/>
+  <path d="M28 196 C70 150 92 210 128 168 C164 126 186 196 228 150 L228 228 L28 228 Z" fill="#0a2a1e"/>
+  <circle cx="74" cy="96" r="42" fill="#10b981" opacity="0.85"/>
+  <circle cx="128" cy="72" r="50" fill="#2dd4bf" opacity="0.8"/>
+  <circle cx="184" cy="100" r="38" fill="#22d3ee" opacity="0.7"/>
+  <path d="M128 118 L128 196" stroke="#ecfdf5" stroke-width="10" stroke-linecap="round"/>
+  <path d="M74 132 L74 196 M184 132 L184 196" stroke="#a7f3d0" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="168" r="9" fill="#ffffff"/>
+  <path d="M40 210 C84 184 118 224 160 198 C188 181 206 200 224 190" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10"/>
+</svg>
