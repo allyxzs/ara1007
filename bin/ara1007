@@ -1,0 +1,13 @@
+#!/bin/sh
+# Launcher for ARA 1007 - Forest Atlas.
+# Uses the release binary if present; otherwise builds/runs with cargo.
+# No external crates are ever downloaded.
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara1007"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+export PATH="$HOME/.cargo/bin:$PATH"
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
