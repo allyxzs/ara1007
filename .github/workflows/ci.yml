@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versions
+        run: |
+          rustc --version
+          cargo --version
+      - name: Tests (fully offline)
+        run: cargo test
+      - name: Demo, main command and chart byte-for-byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara1007
+          ./bin/ara1007 --version
+          ./bin/ara1007 demo
+          ./bin/ara1007 atlas exemplo/atlas.json
+          ./bin/ara1007 grafico /tmp/grafico-1007.svg
+          diff assets/grafico.svg /tmp/grafico-1007.svg
